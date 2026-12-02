@@ -18,9 +18,13 @@ def main():
     manifest_path = ROOT/"results/file_manifest.json"
     if manifest_path.exists():
         manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
-        for name, digest in manifest.items():
+        for name, entry in manifest.items():
             path = ROOT/name
-            assert path.is_file() and sha256(path.read_bytes()).hexdigest() == digest, name
+            assert path.is_file(), name
+            data = path.read_bytes()
+            if entry["mode"] == "lf":
+                data = data.replace(b"\r\n", b"\n")
+            assert sha256(data).hexdigest() == entry["sha256"], name
     trace = json.loads((ROOT/"results/acceptance_trace.json").read_text(encoding="utf-8"))
     previous = Path.cwd()
     with tempfile.TemporaryDirectory() as directory:
