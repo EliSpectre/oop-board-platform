@@ -1,41 +1,34 @@
 面向对象大作业 第一阶段
 姓名：连牛　学号：2026214251
 
-一、已经准备好的材料
-1. 可运行源码：项目根目录main.py、chess_platform/及launch_gui.pyw。
-2. 设计文档：docs/设计文档.pdf，带可填写的仓库与视频链接输入框。
-3. 演示视频：media/第一阶段演示.mp4，4分19.9秒，含中文配音和操作字幕。
-4. 运行与测试记录：results/，57项回归测试、122条验收指令。
-5. Git记录：本目录隐藏的.git/已保留分阶段的真实Commit记录。
+一、提交链接已经补齐
+代码仓库（公开，含完整Commit记录）：
+https://github.com/EliSpectre/oop-board-platform
+清华网盘演示视频：
+https://cloud.tsinghua.edu.cn/d/f29c8697422640b9896c/
 
-二、你最后要做的上传操作
-1. 在GitHub或清华GitLab创建空仓库。
-   创建时不要自动初始化README，以免与本地main分支的历史冲突。
-2. 在本项目目录运行以下命令，将<真实仓库URL>替换为新仓库地址：
-   git remote add origin <真实仓库URL>
-   git push -u origin main
-   如果已添加过origin，先用git remote -v检查，再用git remote set-url origin <真实仓库URL>。
-   确认网页上可以看到源码、设计文档和Commit记录。
-   仓库如果是私有的，需要保证助教有读取权限，具体按课程要求设置。
-3. 把media/第一阶段演示.mp4上传到清华网盘cloud.tsinghua.edu.cn。
-   创建可供课程老师查看的分享链接，按课程要求设置有效期和提取码。
-4. 用PDF阅读器打开docs/设计文档.pdf，在首页两个输入框填入：
-   - GitHub/清华GitLab代码仓库链接。
-   - 清华网盘视频链接。如有提取码，一并写入。
-   另存为最终提交版。使用Adobe Acrobat Reader等支持表单的阅读器；
-   若浏览器不支持保存表单，请下载后使用本地PDF阅读器。
-   也可使用tools/fill_links.py生成已经填好链接且可点击的版本，详见该工具帮助。
-5. 将补完两个链接的设计文档上传至网络学堂。
-   本次准备过程中没有执行任何远程推送、网盘上传或网络学堂提交。
+二、可以直接提交的文件
+docs/设计文档.pdf：10页设计文档，首页已填入可点击的仓库和视频链接。
+源码、GUI、演示视频、测试及运行记录都在本项目中，且已推送GitHub。
+你接下来把设计文档上传至网络学堂即可，按课程要求核对分享链接访问权限。
+本次没有执行网络学堂提交。
 
-三、上传前的本机检查
-python -B -m unittest discover -s tests -v
+三、后续更新代码
+本地隐藏的.git/保留完整开发历史，origin已指向上述GitHub仓库。
+修改后运行测试，再使用：
+git add .
+git commit -m "说明本次修改"
+git push origin main
+如代码结果变化，应同步更新设计文档、视频与材料清单，避免提交过时结果。
+
+四、本机运行与检查
 python main.py --ui cli
 python main.py --ui gui
-打开视频确认声音和画面正常。
-打开填好链接的PDF，确认两条链接完整，且你当前分享权限允许教师查看。
+python -B -m unittest discover -s tests -v
+python -B tools/verify_submission.py
+GUI需要带Tk支持的Python。完整使用说明见README.md。
 
-四、补充说明
-视频是基于真实客户端/后端验收结果生成的自动演示，不是人工操作录屏。
-源码、视频渲染脚本、配音稿及验收记录全部保留，便于复核和继续开发第二阶段。
-设计文档中的第一阶段功能实现与测试结论已经完成；尚待填写的仅为上传后的真实链接。
+五、视频说明
+media/第一阶段演示.mp4时长4分19.9秒，含中文配音和操作字幕。
+视频由真实客户端/后端执行验收指令后生成画面，不是人工操作桌面录屏。
+配音稿、章节、源码和实际运行记录均已保留。

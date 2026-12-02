@@ -51,13 +51,13 @@
 演示视频位于\filename{media/第一阶段演示.mp4}，时长4分19.9秒，分辨率1280×720，使用H.264视频与AAC音频。视频由真实客户端执行验收指令后渲染实际局面，包含离线通用中文语音、指令和反馈字幕；不是人工桌面录屏。配音稿、章节和逐条局面记录一并提供。
 
 \subhead{1.3\quad 提交链接}
-上传源码仓库和清华网盘视频后，请在以下两个PDF表单字段中填写真实链接，再另存为提交版。仓库需能查看Commit记录；视频链接及其提取码应允许课程教师访问。此处未填写尚未创建的远程地址。
+源码已推送至GitHub公开仓库，保留完整Commit记录；演示视频已提供清华网盘分享链接。以下两条链接已填写，可点击访问。提交时请使用本设计文档。
 
 \begin{Form}
 \noindent 代码仓库链接\quad GitHub 或清华GitLab\par\vspace{3pt}
-\noindent\TextField[name=repositoryurl,multiline=true,width=\linewidth,height=32pt,charsize=9pt,borderstyle=U,bordercolor={0.65 0.65 0.65}]{}\par\vspace{10pt}
+\noindent\TextField[name=repositoryurl,value={https://github.com/EliSpectre/oop-board-platform},multiline=true,width=\linewidth,height=32pt,charsize=10pt,borderstyle=U,bordercolor={0.65 0.65 0.65}]{}\par\vspace{10pt}
 \noindent 清华网盘演示视频链接\quad 如有提取码请一并填写\par\vspace{3pt}
-\noindent\TextField[name=videourl,multiline=true,width=\linewidth,height=32pt,charsize=9pt,borderstyle=U,bordercolor={0.65 0.65 0.65}]{}\par
+\noindent\TextField[name=videourl,value={https://cloud.tsinghua.edu.cn/d/f29c8697422640b9896c/},multiline=true,width=\linewidth,height=32pt,charsize=10pt,borderstyle=U,bordercolor={0.65 0.65 0.65}]{}\par
 \end{Form}
 
 \subhead{1.4\quad 规则范围}
@@ -308,7 +308,7 @@ python -B main.py --script samples/demo_commands.txt
 \end{tabular}}
 
 \subhead{10.3\quad 仓库与提交步骤}
-本地\filename{.git/}保留开发过程中实际产生的Commit，没有伪造早期日期。创建GitHub或清华GitLab空仓库后，添加远程地址并推送\filename{main}分支；把MP4上传清华网盘；将两条真实链接填入首页表单并另存后，再提交网络学堂。具体命令见项目根目录\filename{提交说明.txt}。本阶段产物准备没有代替用户进行远程发布或提交。
+源码、设计文档、演示材料与开发历史已推送至\href{https://github.com/EliSpectre/oop-board-platform}{GitHub公开仓库}的\filename{main}分支，清华网盘视频分享链接也已填写在首页。本地\filename{.git/}继续保留实际Commit；后续更改可正常提交并推送。下一步由本人将本设计文档提交至网络学堂，提交方法见\filename{提交说明.txt}。本次未执行网络学堂提交。
 
 \subhead{10.4\quad 后续扩展与当前边界}
 第二阶段可在\filename{GameRules}接口扩展规则，在服务层加入新的对局能力，再由客户端展示；现有存档应通过显式版本迁移兼容。可替换存档策略、增加界面组件或新客户端，避免把业务逻辑放入按钮回调。本阶段未实现联网、AI、棋钟、让子或死子协商，不预设尚未公布的拓展要求。

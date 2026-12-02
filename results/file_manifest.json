@@ -93,11 +93,15 @@
   },
   "docs/report_source/report.tex": {
     "mode": "lf",
-    "sha256": "776dbc9760a425401aa18632eb98a5abbb58ccaf4cd45337fd0fa7dc2a198447"
+    "sha256": "7d528671a253670369f5f378f7950e5ae0bbb45b819b404a69cce29a911f7866"
   },
   "docs/设计文档.pdf": {
     "mode": "binary",
-    "sha256": "5cab96b8c94cf2bd28765ddd0eea0479771b3a466111a97ce126332488c66597"
+    "sha256": "2fe94c1bee98d88dd1d39e14b8d54e8368bddbd659c06b7da9bad5a9210c09af"
+  },
+  "evidence/remote_repository.json": {
+    "mode": "lf",
+    "sha256": "701c74448446247d12073ce857844b2bdf3f68e64a0994c294193a6cc6e3d24b"
   },
   "evidence/source_manifest.json": {
     "mode": "lf",
@@ -149,7 +153,7 @@
   },
   "README.md": {
     "mode": "lf",
-    "sha256": "d643f4879ce11407f73bf106ce09e69d92fa71c8ad494cc657bc8ae24ef7359f"
+    "sha256": "5d076cab4de6b6fc9e79a3cef20cc937a4b30693c53b581fc37b559867529649"
   },
   "results/acceptance_output.txt": {
     "mode": "lf",
@@ -229,6 +233,6 @@
   },
   "提交说明.txt": {
     "mode": "lf",
-    "sha256": "d63fe3b373ed2a37d641f617b062a9edbe1bca876813c169444ecf718c849171"
+    "sha256": "528169d6001c6bf5b7a897dd1d534f7b4ec86823b25635faa9156c5dc57cc10c"
   }
 }
