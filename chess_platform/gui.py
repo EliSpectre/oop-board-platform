@@ -105,6 +105,10 @@ class GraphicalClient:
     def file_command(self, name):
         from .commands import Command
         reply = self.service.dispatch(Command(name, (self.path.get(),)))
+        if name == "load" and reply.ok:
+            config = self.service.session.config
+            self.kind.set(config.title)
+            self.size.set(str(config.size))
         self.log(("成功：" if reply.ok else "错误：")+reply.message)
         self.refresh()
 
@@ -186,6 +190,9 @@ class GraphicalClient:
 
 
 def run_gui():
-    root = tk.Tk()
+    try:
+        root = tk.Tk()
+    except tk.TclError as exc:
+        raise RuntimeError("无法初始化Tk，请使用带完整Tcl/Tk的Python，或改用--ui cli") from exc
     GraphicalClient(root)
     root.mainloop()
