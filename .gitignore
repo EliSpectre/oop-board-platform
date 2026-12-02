@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*.tmp
+.venv/
+local_saves/
+*.log
+docs/build/
+*.aux
+*.out
+*.toc
